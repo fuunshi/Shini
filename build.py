@@ -261,7 +261,7 @@ def not_found():
 # output directory, so CI never republishes stale pages already in the repository.
 SITE_ROOT=ROOT
 PUBLIC_DIRS=('assets','css','img','library')
-PUBLIC_FILES=('CNAME','favicon.ico')
+PUBLIC_FILES=('CNAME','favicon.ico','googled0c840fa215994ec.html')
 
 def validate_project_ids():
     ids=[p['id'] for p in PROJECTS]
