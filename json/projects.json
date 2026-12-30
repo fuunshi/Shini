@@ -40,7 +40,14 @@
     ],
     "description": "Automated Nepali and English news aggregation platform with hybrid TF-IDF + TextRank summarization.",
     "fullDescription": "NewsByte is an automated news aggregation and summarization platform for Nepali and English news portals. Scrapy and Playwright spiders collect articles from Ekantipur and The Kathmandu Post, which flow through RabbitMQ so scraping, summarization, and storage run as parallel pipelines. A hybrid TF-IDF + TextRank algorithm condenses each article to roughly 30% of its original length. The backend is a NestJS API with Prisma over PostgreSQL, exposing JWT-authenticated endpoints with full-text search via tsvector, and the frontend is a responsive React 18 + TypeScript app. Orchestrated with Docker Compose and covered by Jest end-to-end tests.",
-    "codeLink": "https://github.com/fuunshi/newsbyte"
+    "codeLink": "https://github.com/fuunshi/newsbyte",
+    "imageMeta": {
+      "./assets/projects/newsbyte/main.png": {
+        "alt": "NewsByte interface showing Nepali news article cards, summaries, categories and language filters.",
+        "caption": "NewsByte website — original screenshot supplied by the developer."
+      }
+    },
+    "cardImageNote": "Original website screenshot"
   },
   {
     "id": "artours",
@@ -57,8 +64,7 @@
     ],
     "description": "Personal project: a Django e-commerce platform for buying and selling artwork, with a Django admin panel.",
     "fullDescription": "ArtOurs is a personal project: a full e-commerce platform for buying and selling artwork, built end to end with Django and its templating engine rather than a separate frontend framework. Artists create profiles and list paintings, sculptures, and crafts for sale, while buyers browse and filter listings by medium, style, and price, and commission custom pieces directly from artists. The platform supports multiple user roles, secure transactions, and ratings and reviews, with a Django admin panel for managing users, listings, and orders. Everything is server-rendered with Django views, ORM models, forms, and templates, and containerized with Docker for consistent development and deployment.",
-    "codeLink": "https://github.com/fuunshi/ArtOurs",
-    "demoLink": "https://fuunshi.pythonanywhere.com"
+    "codeLink": "https://github.com/fuunshi/ArtOurs"
   },
   {
     "id": "scrape-data",
@@ -81,7 +87,10 @@
   {
     "id": "neurox",
     "images": [
-      "./assets/projects/neurox/main.png"
+      "./assets/projects/neurox/main.png",
+      "./assets/projects/neurox/sources.png",
+      "./assets/projects/neurox/generation-form.png",
+      "./assets/projects/neurox/quiz-results.png"
     ],
     "title": "Neurox",
     "subheader": "Personal project",
@@ -98,12 +107,34 @@
       "Docker"
     ],
     "description": "Turns your own study material into flashcards, quizzes and summaries, with no language model.",
-    "fullDescription": "Neurox turns your own study material into review cards: you bring the text, it drafts flashcards, multiple-choice questions, cloze deletions, keywords and summaries, and you keep the ones worth remembering. It runs as three services: a Next.js app-router front end, a NestJS API on Fastify with PostgreSQL via MikroORM and Redis/BullMQ handling email and background card generation, and a Python service that does the generation itself. That service deliberately avoids a language model: spaCy for parsing, TF-IDF for keywords, TextRank for summarisation, WordNet for synonym checks and dependency patterns for definitions, so it runs on a small VPS, costs nothing per call and works with no network access. The backend deploys as two runtimes from one codebase: an HTTP API and a queue worker."
+    "fullDescription": "Neurox turns your own study material into review cards: you bring the text, it drafts flashcards, multiple-choice questions, cloze deletions, keywords and summaries, and you keep the ones worth remembering. It runs as three services: a Next.js app-router front end, a NestJS API on Fastify with PostgreSQL via MikroORM and Redis/BullMQ handling email and background card generation, and a Python service that does the generation itself. That service deliberately avoids a language model: spaCy for parsing, TF-IDF for keywords, TextRank for summarisation, WordNet for synonym checks and dependency patterns for definitions, so it runs on a small VPS, costs nothing per call and works with no network access. The backend deploys as two runtimes from one codebase: an HTTP API and a queue worker.",
+    "codeLink": "https://github.com/fuunshi/neurox",
+    "imageMeta": {
+      "./assets/projects/neurox/main.png": {
+        "alt": "Neurox successful card generation status and review drafts action.",
+        "caption": "Successful card generation and review gate — screenshot from the final defence (Fig. 4.5)."
+      },
+      "./assets/projects/neurox/sources.png": {
+        "alt": "Neurox source library with extracted study materials and source status.",
+        "caption": "Source library and extraction status — final defence, Fig. 4.3."
+      },
+      "./assets/projects/neurox/generation-form.png": {
+        "alt": "Neurox form selecting a deck, source and maximum number of draft cards.",
+        "caption": "Generation form linking a source to a deck — final defence, Fig. 4.4."
+      },
+      "./assets/projects/neurox/quiz-results.png": {
+        "alt": "Neurox quiz results with per-question feedback and explanation of schedule isolation.",
+        "caption": "Quiz feedback and independent review scheduling — final defence, Fig. 4.11."
+      }
+    },
+    "cardImageNote": "Final defence screenshot"
   },
   {
     "id": "netgap",
     "images": [
-      "./assets/projects/netgap/main.png"
+      "./assets/projects/netgap/main.png",
+      "./assets/projects/netgap/devices.png",
+      "./assets/projects/netgap/history.png"
     ],
     "title": "Netgap",
     "subheader": "Personal project",
@@ -116,7 +147,23 @@
       "Security"
     ],
     "description": "A network security scanner in Rust: discovers devices, fingerprints them and rates their exposures.",
-    "fullDescription": "Netgap is a network security scanner written in Rust, built as a workspace of focused crates rather than a single binary. It discovers devices on a local network with ARP scanning, probes for exposed or weakly configured services such as Telnet, FTP, SMB and SNMP, then fingerprints each host through MAC OUI lookups, TTL-based OS detection and banner grabbing. Findings are scored and persisted to SQLite, so scan history can be compared over time to see exactly what changed on a network between runs, and results export as terminal output, JSON, Markdown, HTML or CSV."
+    "fullDescription": "Netgap is a network security scanner written in Rust, built as a workspace of focused crates rather than a single binary. It discovers devices on a local network with ARP scanning, probes for exposed or weakly configured services such as Telnet, FTP, SMB and SNMP, then fingerprints each host through MAC OUI lookups, TTL-based OS detection and banner grabbing. Findings are scored and persisted to SQLite, so scan history can be compared over time to see exactly what changed on a network between runs. A desktop GUI and CLI share the stored history; results export as terminal output, JSON, Markdown, HTML or CSV.",
+    "codeLink": "https://github.com/fuunshi/netgap",
+    "imageMeta": {
+      "./assets/projects/netgap/main.png": {
+        "alt": "Netgap v1.0.11 desktop dashboard with network health score and findings (demo data).",
+        "caption": "Dashboard — official Netgap v1.0.11 Linux GUI, populated with synthetic demo data; not live scan results."
+      },
+      "./assets/projects/netgap/devices.png": {
+        "alt": "Netgap device inventory and findings detail for a demonstration network.",
+        "caption": "Device inventory and per-host findings — synthetic demo data."
+      },
+      "./assets/projects/netgap/history.png": {
+        "alt": "Netgap scan history and findings over time for a synthetic sample network.",
+        "caption": "Scan history and trend view — synthetic demo data."
+      }
+    },
+    "cardImageNote": "Official GUI · Demo data"
   },
   {
     "id": "clarity",

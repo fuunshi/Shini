@@ -1,0 +1,146 @@
+{
+  "vigile-ai": {
+    "category": "Production systems · Cybersecurity",
+    "headline": "Operating backend infrastructure for a security SaaS.",
+    "role": "Primary backend engineer",
+    "context": "Vigile AI monitors breach data and delivers actionable alerts and reporting. A production security product needs reliable APIs, controlled access, background processing and a deployment model that can evolve without compromising availability.",
+    "contributions": [
+      "Owned backend architecture and production operations, from API development and authentication to background jobs and releases.",
+      "Designed and maintained a load-balanced, multi-server architecture with dedicated application servers, PostgreSQL and Redis.",
+      "Integrated Stripe subscriptions and payments, and collaborated with VAPT engineers on application security remediation.",
+      "Diagnosed and resolved live-system issues across APIs, authentication and asynchronous workflows."
+    ],
+    "architecture": [
+      [
+        "Traffic",
+        "Client requests"
+      ],
+      [
+        "Application tier",
+        "Load-balanced API services"
+      ],
+      [
+        "Data & processing",
+        "PostgreSQL, Redis, background jobs"
+      ]
+    ],
+    "tradeoffs": [
+      "Separating application and data infrastructure allows the application tier to scale independently while introducing operational complexity.",
+      "Asynchronous processing keeps long-running work away from synchronous request handling; worker failures and retries must be accounted for.",
+      "Security-sensitive APIs require authorization, validation and predictable failure handling throughout the system."
+    ],
+    "outcome": "Production ownership includes architecture, deployment, billing, troubleshooting and security remediation—not just feature development. The system supports horizontally scalable backend services.",
+    "note": "This is a high-level conceptual overview based on publicly described responsibilities. Internal topology, customer data and security-sensitive implementation details are intentionally omitted."
+  },
+  "netgap": {
+    "category": "Systems programming · Network security",
+    "headline": "A Rust-based network discovery and exposure assessment tool.",
+    "role": "Personal project",
+    "context": "Understanding a network requires more than a list of connected devices. Netgap brings discovery, host fingerprinting, exposure assessment and persistent scan history into a unified tool for authorized network inspection.",
+    "contributions": [
+      "Organized the scanner as a Rust workspace of focused crates with Tokio-based asynchronous networking.",
+      "Implemented local device discovery, host fingerprinting and checks for exposed or weakly configured services.",
+      "Scored findings and stored scan history in SQLite, enabling comparisons between runs.",
+      "Built CLI and desktop interfaces sharing persistent scan history, with terminal output and structured exports (JSON, Markdown, HTML and CSV)."
+    ],
+    "architecture": [
+      [
+        "Discovery",
+        "Local network inventory"
+      ],
+      [
+        "Fingerprint",
+        "Identify hosts and services"
+      ],
+      [
+        "Assessment",
+        "Score findings"
+      ],
+      [
+        "History",
+        "SQLite & report exports"
+      ]
+    ],
+    "tradeoffs": [
+      "Asynchronous networking supports concurrent I/O while making timeout and error handling important.",
+      "A modular crate structure separates discovery, assessment and reporting concerns.",
+      "SQLite provides portable local persistence without requiring a separate database server."
+    ],
+    "outcome": "A working network assessment workflow with repeatable scan history and multiple report formats. It is intended for networks the operator is authorized to inspect.",
+    "note": "No penetration-testing or detection-rate claims are made; the case study describes implemented capabilities."
+  },
+  "neurox": {
+    "category": "Distributed applications · Classical NLP",
+    "headline": "Study materials to review cards, without an LLM dependency.",
+    "role": "Personal / academic project",
+    "context": "Creating flashcards and quizzes manually takes time. Neurox drafts structured study material from a student's own notes, using classical natural-language processing rather than a model API. Students retain control over which drafts to keep.",
+    "contributions": [
+      "Built a three-service application with a Next.js frontend, NestJS/Fastify API and Python generation service.",
+      "Separated HTTP requests and background processing into two runtimes from one backend codebase, using Redis and BullMQ.",
+      "Combined spaCy parsing, dependency patterns, TF-IDF, TextRank and WordNet to generate drafts and summaries.",
+      "Persisted application data in PostgreSQL and made draft review part of the workflow."
+    ],
+    "architecture": [
+      [
+        "Web app",
+        "Next.js"
+      ],
+      [
+        "Backend",
+        "NestJS API / PostgreSQL"
+      ],
+      [
+        "Job queue",
+        "Redis / BullMQ worker"
+      ],
+      [
+        "NLP service",
+        "Python / spaCy"
+      ]
+    ],
+    "tradeoffs": [
+      "Classical NLP eliminates per-call model costs and can run without network access, but generated content is constrained by rule quality.",
+      "Queued generation separates expensive text processing from interactive requests.",
+      "Reviewing generated drafts acknowledges that automated generation can be incomplete or incorrect."
+    ],
+    "outcome": "An end-to-end architecture that generates flashcard and quiz drafts from source documents. The result is a study assistance workflow, not a guarantee of generation accuracy.",
+    "note": "Describes the implemented architecture and purpose; generation quality is not presented as a validated production benchmark."
+  },
+  "newsbyte": {
+    "category": "Data pipelines · Extractive NLP",
+    "headline": "Automated bilingual news aggregation and summarization.",
+    "role": "Personal project",
+    "context": "NewsByte collects Nepali and English news articles, condenses them with extractive summarization, and makes the resulting collection searchable. The architecture separates data acquisition, processing and delivery.",
+    "contributions": [
+      "Created article collection pipelines using Scrapy and Playwright.",
+      "Used RabbitMQ to decouple scraping, summarization and storage stages.",
+      "Combined TF-IDF and TextRank for extractive summaries with a target length of roughly 30% of the original article.",
+      "Built a NestJS API with Prisma/PostgreSQL, JWT authentication and full-text search; orchestrated services with Docker Compose and added Jest end-to-end tests."
+    ],
+    "architecture": [
+      [
+        "Collection",
+        "Scrapy / Playwright"
+      ],
+      [
+        "Messaging",
+        "RabbitMQ"
+      ],
+      [
+        "Processing",
+        "TF-IDF + TextRank"
+      ],
+      [
+        "Delivery",
+        "PostgreSQL / NestJS API"
+      ]
+    ],
+    "tradeoffs": [
+      "Messaging decouples independently operating pipeline stages, but introduces queue-management and failure-handling requirements.",
+      "Extractive summarization preserves source sentences rather than generating new claims, with limitations on conciseness and coherence.",
+      "PostgreSQL full-text search supports article discovery without requiring another search service."
+    ],
+    "outcome": "An automated pipeline for collection, summarization, persistent storage and searchable delivery, with API tests. Summary length is a design target, not a verified accuracy score.",
+    "note": "The source repository is available for readers who want to inspect the implementation."
+  }
+}

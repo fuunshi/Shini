@@ -1,7 +1,7 @@
 [
     {
         "name": "GitHub",
-        "url": "https://www.github.com/fuunshi",
+        "url": "https://github.com/fuunshi",
         "icon": "fab fa-github",
         "color": "#333"
     },
@@ -31,7 +31,7 @@
     },
     {
         "name": "Blog",
-        "url": "https://blog.pranilshrestha.com.np",
+        "url": "https://blog.pranilshrestha.com.np/",
         "icon": "fas fa-blog",
         "color": "#FF6B6B"
     }

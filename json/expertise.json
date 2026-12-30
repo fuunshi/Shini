@@ -1,0 +1,346 @@
+{
+  "capabilities": [
+    {
+      "id": "backend-apis",
+      "title": "Backend & API architecture",
+      "summary": "Design and build maintainable server-side applications, REST APIs, authentication and service boundaries for web and mobile products.",
+      "detail": "I build APIs around the application's data, business rules and failure modes. Python and JavaScript/TypeScript are my main languages. I work with Django, FastAPI, Node.js, NestJS and Go, choosing the frameworks that fit the system.",
+      "work": [
+        "API contracts, modular application design, access control and input validation",
+        "Service decomposition, integrations and real-time communication",
+        "Testing, documentation and reusable backend foundations"
+      ],
+      "stack": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "Django",
+        "FastAPI",
+        "Node.js",
+        "NestJS",
+        "Fastify",
+        "Express",
+        "Go"
+      ],
+      "projects": [
+        "vigile-ai",
+        "newsbyte",
+        "neurox"
+      ]
+    },
+    {
+      "id": "data-systems",
+      "title": "Data & asynchronous processing",
+      "summary": "Design database schemas, improve queries and caching, and build background processing pipelines that keep user-facing APIs responsive.",
+      "detail": "Relational data, cache invalidation and asynchronous processing are interconnected engineering decisions. I work with PostgreSQL, MySQL, Redis and message queues to separate persistent state from expensive or scheduled tasks.",
+      "work": [
+        "Relational schema design, indexes, query analysis and optimization",
+        "Job scheduling, background workers, retries and data ingestion pipelines",
+        "Data processing and classical NLP with Python"
+      ],
+      "stack": [
+        "PostgreSQL",
+        "MySQL",
+        "Redis",
+        "RabbitMQ",
+        "BullMQ",
+        "Prisma",
+        "SQLite"
+      ],
+      "projects": [
+        "neurox",
+        "newsbyte",
+        "scrape-data"
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "title": "Infrastructure & production operations",
+      "summary": "Deploy and operate backend systems with cloud or VPS infrastructure, containers, reverse proxies, load balancing and CI/CD.",
+      "detail": "I treat deployment and maintenance as part of backend engineering. My production work includes multi-server architecture, dedicated application and data infrastructure, server configuration, releases and live troubleshooting.",
+      "work": [
+        "Linux and VPS administration, AWS EC2/RDS and Docker deployments",
+        "Nginx, reverse proxies, load balancing, DNS and domain configuration",
+        "CI/CD workflows, repeatable environment setup and operational troubleshooting"
+      ],
+      "stack": [
+        "AWS",
+        "Docker",
+        "Linux",
+        "Nginx",
+        "GitHub Actions",
+        "PM2",
+        "Bash"
+      ],
+      "projects": [
+        "vigile-ai"
+      ],
+      "repos": [
+        {
+          "name": "Machine Bootstrap",
+          "url": "https://github.com/fuunshi/machine-bootstrap"
+        }
+      ]
+    },
+    {
+      "id": "security-reliability",
+      "title": "Security, quality & reliability",
+      "summary": "Strengthen authentication, API security, testing and error handling; collaborate on vulnerability remediation and production fixes.",
+      "detail": "Working on security-sensitive software affects how I design ordinary application features. I focus on clear authorization boundaries, robust input handling, code quality and predictable error paths, and collaborate with security specialists when remediation is required.",
+      "work": [
+        "Authentication, authorization, secure payments and OWASP-aware development",
+        "Unit, integration and end-to-end testing, debugging and code review",
+        "VAPT remediation collaboration and authorized network exposure assessment"
+      ],
+      "stack": [
+        "JWT",
+        "OWASP Top 10",
+        "Jest",
+        "Python unit tests",
+        "Postman",
+        "Rust"
+      ],
+      "projects": [
+        "vigile-ai",
+        "netgap",
+        "newsbyte"
+      ]
+    },
+    {
+      "id": "product-integrations",
+      "title": "Product workflows & integrations",
+      "summary": "Build business applications and reliable integrations for subscriptions, payments, webhooks, e-commerce, accounting and operational workflows.",
+      "detail": "I can help connect a product's domain model with external systems and user-facing workflows. My experience includes subscription and payment infrastructure, POS and accounting backends, e-commerce, messaging, and third-party APIs.",
+      "work": [
+        "Stripe subscriptions, payment gateway flows, webhook handling and error recovery",
+        "Catalogs, orders, accounting, ERP and booking workflows",
+        "Microsoft Graph, external API integration and real-time features"
+      ],
+      "stack": [
+        "Stripe",
+        "Webhooks",
+        "Microsoft Graph",
+        "WebSockets",
+        "REST APIs"
+      ],
+      "projects": [
+        "vigile-ai",
+        "artours",
+        "clarity"
+      ]
+    },
+    {
+      "id": "web-delivery",
+      "title": "End-to-end web delivery",
+      "summary": "Take web applications from requirements and design through implementation, responsive interfaces, deployment, DNS, and on-page SEO.",
+      "detail": "Backend engineering is my main specialization, but I can also deliver the surrounding web application when a project needs it. I work on server-rendered and modern React-based applications, and make sure the website is usable and discoverable.",
+      "work": [
+        "Full-stack implementation, responsive interfaces and cross-browser compatibility",
+        "Domains, DNS, hosting, deployment and technical on-page SEO",
+        "Technical documentation, code review and collaboration with design and product teams"
+      ],
+      "stack": [
+        "Django",
+        "React",
+        "Next.js",
+        "HTML",
+        "CSS",
+        "Tailwind"
+      ],
+      "projects": [
+        "artours",
+        "neurox"
+      ]
+    }
+  ],
+  "core_toolkit": [
+    {
+      "title": "Languages & frameworks",
+      "items": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "Django",
+        "FastAPI",
+        "Node.js",
+        "NestJS",
+        "Fastify",
+        "Express.js",
+        "SQL",
+        "Bash",
+        "Microservices"
+      ]
+    },
+    {
+      "title": "Data & messaging",
+      "items": [
+        "PostgreSQL",
+        "Redis",
+        "MySQL",
+        "SQLite",
+        "MongoDB",
+        "RabbitMQ",
+        "BullMQ",
+        "Prisma",
+        "MikroORM",
+        "Schema design",
+        "Query optimization"
+      ]
+    },
+    {
+      "title": "Systems & developer tools",
+      "items": [
+        "Go",
+        "Gin",
+        "GORM",
+        "Rust",
+        "Tokio",
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Makefiles",
+        "OpenAPI / Swagger",
+        "Postman"
+      ]
+    },
+    {
+      "title": "Infrastructure & deployment",
+      "items": [
+        "AWS EC2",
+        "AWS RDS",
+        "Docker",
+        "Docker Compose",
+        "Linux",
+        "Nginx",
+        "PM2",
+        "GitHub Actions",
+        "CI/CD",
+        "VPS administration",
+        "Load balancing",
+        "DNS"
+      ]
+    },
+    {
+      "title": "Security & engineering quality",
+      "items": [
+        "API security",
+        "JWT",
+        "Secure coding",
+        "OWASP Top 10",
+        "VAPT remediation",
+        "Unit testing",
+        "Integration testing",
+        "Jest",
+        "End-to-end testing",
+        "Debugging",
+        "Code review"
+      ]
+    },
+    {
+      "title": "Integrations & data processing",
+      "items": [
+        "Stripe",
+        "Webhooks",
+        "Microsoft Graph",
+        "WebSockets",
+        "Scrapy",
+        "Playwright",
+        "Pandas",
+        "spaCy",
+        "TF-IDF",
+        "TextRank"
+      ]
+    },
+    {
+      "title": "Web product development",
+      "items": [
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "HTML",
+        "CSS",
+        "Responsive design",
+        "Cross-browser compatibility",
+        "SEO",
+        "MVC",
+        "System design",
+        "REST APIs"
+      ]
+    },
+    {
+      "title": "Ways of working",
+      "items": [
+        "Technical documentation",
+        "Cross-functional collaboration",
+        "Agile / Scrum",
+        "Mentorship",
+        "Production troubleshooting",
+        "Requirement analysis"
+      ]
+    }
+  ],
+  "additional_toolkit": [
+    {
+      "title": "Server & website tooling",
+      "items": [
+        "Apache",
+        "cPanel",
+        "FTP / FileZilla",
+        "PHP",
+        "Laravel"
+      ]
+    },
+    {
+      "title": "Developer & business tools",
+      "items": [
+        "Bitbucket",
+        "VS Code",
+        "IntelliJ IDEA",
+        "Replit",
+        "HubSpot"
+      ]
+    },
+    {
+      "title": "Supporting design skills",
+      "items": [
+        "UI/UX design",
+        "Graphic design",
+        "Domain setup",
+        "Payment gateway integration"
+      ]
+    }
+  ],
+  "open_source": [
+    {
+      "title": "Go backend template",
+      "description": "A reusable Go API foundation using Gin, GORM, PostgreSQL, Docker, JWT, unit tests and Swagger documentation.",
+      "url": "https://github.com/fuunshi/go-backend-template",
+      "tags": [
+        "Go",
+        "Gin",
+        "GORM",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "Machine Bootstrap",
+      "description": "Scripts for repeatable setup of servers, development environments and personal machines.",
+      "url": "https://github.com/fuunshi/machine-bootstrap",
+      "tags": [
+        "Bash",
+        "Linux",
+        "Automation"
+      ]
+    },
+    {
+      "title": "Netgap",
+      "description": "A Rust systems-programming project for authorized network discovery, fingerprinting and assessment reports.",
+      "url": "https://github.com/fuunshi/netgap",
+      "tags": [
+        "Rust",
+        "Networking",
+        "SQLite"
+      ]
+    }
+  ]
+}

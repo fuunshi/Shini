@@ -1,0 +1,103 @@
+{
+  "name": "Pranil Shrestha",
+  "headline": "Backend Engineer | Production Systems & Application Security",
+  "location": "Kathmandu Valley, Nepal",
+  "summary": "Backend engineer focused on designing, building and operating production software. Works primarily with Python and JavaScript/TypeScript across APIs, data systems, asynchronous workloads, cloud infrastructure and application security. Owns backend architecture, releases and live-system troubleshooting, and works closely with product and security teams.",
+  "education": [
+    {
+      "degree": "Bachelor of Computer Application (BCA)",
+      "institution": "Samriddhi College, Tribhuvan University",
+      "period": "2022 – 2026"
+    }
+  ],
+  "awards": [
+    {
+      "title": "1st Runner-up, Intra-College Hackathon",
+      "institution": "Samriddhi College",
+      "period": "September 2024"
+    }
+  ],
+  "languages": [
+    "Nepali — Native / bilingual",
+    "English — Fluent",
+    "Hindi — Proficient"
+  ],
+  "projects": [
+    {
+      "id": "netgap",
+      "summary": "Rust workspace for authorized network discovery, exposure assessment, SQLite scan history and structured reporting."
+    },
+    {
+      "id": "neurox",
+      "summary": "NestJS/Fastify, PostgreSQL and BullMQ application with a separate Python NLP service that drafts study cards and quizzes."
+    },
+    {
+      "id": "newsbyte",
+      "summary": "Nepali and English news aggregation with RabbitMQ, Scrapy, TF-IDF/TextRank, PostgreSQL and Jest API tests."
+    }
+  ],
+  "core_skills": [
+    {
+      "title": "Backend",
+      "items": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "Django",
+        "FastAPI",
+        "Node.js",
+        "NestJS",
+        "Fastify",
+        "Go"
+      ]
+    },
+    {
+      "title": "Data & messaging",
+      "items": [
+        "PostgreSQL",
+        "Redis",
+        "MySQL",
+        "MongoDB",
+        "RabbitMQ",
+        "BullMQ",
+        "Prisma"
+      ]
+    },
+    {
+      "title": "Infrastructure",
+      "items": [
+        "AWS EC2/RDS",
+        "Docker",
+        "Linux",
+        "Nginx",
+        "PM2",
+        "CI/CD",
+        "GitHub Actions",
+        "Load balancing"
+      ]
+    },
+    {
+      "title": "Security & quality",
+      "items": [
+        "Authentication",
+        "OWASP-aware coding",
+        "VAPT remediation",
+        "Testing",
+        "Code review",
+        "Production troubleshooting"
+      ]
+    },
+    {
+      "title": "Additional engineering",
+      "items": [
+        "Rust",
+        "Bash",
+        "SQL",
+        "WebSockets",
+        "Stripe",
+        "Webhooks",
+        "Microsoft Graph"
+      ]
+    }
+  ]
+}

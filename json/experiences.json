@@ -5,12 +5,11 @@
     "href": "https://cynicaltechnology.com/",
     "logo": "./assets/companies/cynical.png",
     "description": [
-      "→ Owned backend architecture and production operations for Vigile.ai as the primary backend engineer, covering API development, authentication, background processing, deployments, and system reliability.",
-      "→ Designed and maintained a multi-server production architecture with load balancing, dedicated application servers, PostgreSQL and Redis infrastructure, supporting horizontally scalable backend services.",
-      "→ Managed deployments and ongoing maintenance across 3 production projects and the company website, handling server configuration, application releases, troubleshooting, and operational changes.",
-      "→ Integrated Stripe-based subscription and payment system for real-world transactions",
-      "→ Resolved 23+ production issues/hotfixes across authentication, APIs, and background processing workflows, maintaining system stability in live environments.",
-      "→ Collaborated with VAPT engineers to identify and remediate application security vulnerabilities."
+      "→ Own backend architecture and production operations for Vigile.ai as its primary backend engineer, covering API development, authentication, background workers, releases and reliability.",
+      "→ Designed and maintained a load-balanced, multi-server production architecture with dedicated application servers, PostgreSQL and Redis, supporting horizontal scaling.",
+      "→ Manage deployments and ongoing maintenance across multiple production applications, including server configuration, operational changes and troubleshooting.",
+      "→ Implemented Stripe subscription and payment infrastructure.",
+      "→ Diagnose and resolve live-system issues across authentication, APIs and asynchronous workflows, and collaborate with VAPT engineers on vulnerability remediation."
     ],
     "from": "May 2025",
     "to": "present"
