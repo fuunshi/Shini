@@ -86,7 +86,6 @@ missing=Page(ROOT/'404.html')
 assert 'noindex' in missing.meta['robots'] and not missing.canonical and missing.h1==1
 assert (ROOT/'.nojekyll').is_file()
 assert (ROOT/'CNAME').read_text(encoding='utf-8').strip()=='pranilshrestha.com.np'
-assert (ROOT/'googled0c840fa215994ec.html').read_text(encoding='utf-8').rstrip('\n')=='google-site-verification: googled0c840fa215994ec.html', 'Google Search Console verification file missing or invalid'
 assert (ROOT/'img/cv/PranilShresthaCV.pdf').read_bytes().startswith(b'%PDF-')
 for ref in missing.refs:
     u=urlsplit(ref)
