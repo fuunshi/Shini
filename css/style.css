@@ -82,11 +82,13 @@
 .supporting-heading p{font-size:.92rem}
 .additional-toolkit{background:#141b1e;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px}
 .additional-toolkit .toolkit-group{border:0}
-.repo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
-.repo-card{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:23px;display:flex;flex-direction:column;gap:13px;min-width:0}
+.repo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:15px}
+.repo-card{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:23px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;min-width:0}
+.repo-card-content{display:grid;gap:8px;flex:1 1 280px;min-width:0}
+.repo-card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;flex:0 1 auto}
 .repo-card h3{font-size:1.16rem;line-height:1.35}
 .repo-card p{font-size:.92rem;line-height:1.6}
-.repo-card .tag-list{margin-top:auto}
+.repo-card .tag-list{margin-top:2px}
 .resume-hero .page-title{margin-bottom:8px}
 .resume-location{font-size:.98rem;margin-top:8px;color:var(--quiet)}
 .resume-contact-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:13px;color:var(--accent);font-size:.93rem}

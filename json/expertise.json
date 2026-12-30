@@ -74,12 +74,6 @@
       ],
       "projects": [
         "vigile-ai"
-      ],
-      "repos": [
-        {
-          "name": "Machine Bootstrap",
-          "url": "https://github.com/fuunshi/machine-bootstrap"
-        }
       ]
     },
     {
@@ -312,27 +306,6 @@
   ],
   "open_source": [
     {
-      "title": "Go backend template",
-      "description": "A reusable Go API foundation using Gin, GORM, PostgreSQL, Docker, JWT, unit tests and Swagger documentation.",
-      "url": "https://github.com/fuunshi/go-backend-template",
-      "tags": [
-        "Go",
-        "Gin",
-        "GORM",
-        "PostgreSQL"
-      ]
-    },
-    {
-      "title": "Machine Bootstrap",
-      "description": "Scripts for repeatable setup of servers, development environments and personal machines.",
-      "url": "https://github.com/fuunshi/machine-bootstrap",
-      "tags": [
-        "Bash",
-        "Linux",
-        "Automation"
-      ]
-    },
-    {
       "title": "Netgap",
       "description": "A Rust systems-programming project for authorized network discovery, fingerprinting and assessment reports.",
       "url": "https://github.com/fuunshi/netgap",
@@ -340,7 +313,8 @@
         "Rust",
         "Networking",
         "SQLite"
-      ]
+      ],
+      "project_id": "netgap"
     }
   ]
 }

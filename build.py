@@ -212,12 +212,17 @@ def expertise_page():
         </article>''')
     def toolkit(groups):
         return ''.join(f'<article class="toolkit-group"><h3>{E(g["title"])}</h3><p>{E(" · ".join(g["items"]))}</p></article>' for g in groups)
-    repos=''.join(f'''<article class="repo-card"><h3>{ext(r["url"],E(r["title"])+" ↗","")}</h3><p>{E(r["description"])}</p>{tags(r['tags'])}</article>''' for r in EXPERTISE['open_source'])
+    repo_cards=[]
+    for r in EXPERTISE['open_source']:
+        project_id=r.get('project_id')
+        detail=a(link_for(BY_ID[project_id],prefix),"Read case study →","small-link") if project_id else ''
+        repo_cards.append(f'''<article class="repo-card"><div class="repo-card-content"><h3>{E(r["title"])}</h3><p>{E(r["description"])}</p>{tags(r['tags'])}</div><div class="repo-card-actions">{detail}{ext(r["url"],"View repository ↗","small-link")}</div></article>''')
+    repos=''.join(repo_cards)
     main=f'''<main id="main" class="expertise-page">
       <section class="page-hero"><div class="wrap">{simple_crumb("Backend expertise")}<p class="eyebrow">Technical expertise</p><h1 class="page-title">Backend engineering expertise</h1><p class="page-deck">I'm a backend engineer based in Kathmandu, Nepal. I design and operate APIs, data workflows and production systems. Python and JavaScript/TypeScript are my main languages; I choose the tools that fit the system.</p><div class="actions">{a("#capabilities","Explore capabilities ↓","btn btn-primary")}{a("../resume/","View résumé →","btn btn-secondary")}{a("../#contact","Get in touch","btn btn-secondary")}</div></div></section>
       <section class="section" id="capabilities"><div class="wrap">{section_head("How I can help","Practical engineering capabilities, with links to the projects that demonstrate them.")}<div class="capability-details-grid">{''.join(cards)}</div></div></section>
       <section class="section" id="toolkit"><div class="wrap">{section_head("Tools & skills","My core backend stack and complementary tools, grouped by how I use them.")}<div class="toolkit-grid">{toolkit(EXPERTISE['core_toolkit'])}</div><div class="supporting-heading"><h3>Additional tools &amp; capabilities</h3><p>Supporting knowledge for projects that need a broader web stack or specialized tooling.</p></div><div class="toolkit-grid additional-toolkit">{toolkit(EXPERTISE['additional_toolkit'])}</div></div></section>
-      <section class="section" id="open-source"><div class="wrap">{section_head("Engineering tools & open source","A few things I build outside of production client work.",ext("https://github.com/fuunshi","GitHub profile ↗"))}<div class="repo-grid">{repos}</div></div></section>
+      <section class="section" id="open-source"><div class="wrap">{section_head("Open-source engineering","",ext("https://github.com/fuunshi","GitHub profile ↗"))}<div class="repo-grid">{repos}</div></div></section>
       <section class="contact"><div class="wrap"><h2>Have an engineering problem to solve?</h2><p>Let's discuss the system, the trade-offs and the right approach.</p><div class="actions">{a("mailto:mail@pranilshrestha.com.np","Send an email →","btn btn-primary")}{a("../#projects","View selected work","btn btn-secondary")}</div></div></section>
     </main>'''
     return document(title,desc,'/expertise/',prefix,main,schema=secondary_schema('/expertise/',title,desc,'Backend expertise'))
